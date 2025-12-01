@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+  </head>
+  <body>
+    <div
+      style="
+        margin: auto;
+        text-align: center;
+        background-color: antiquewhite;
+        width: 300px;
+        padding: 5px;
+
+        margin-top: 24px;
+      "
+    >
+      <h2>Registration Form</h2>
+
+      <form id="regForm">
+        User-name: <br />
+        <input type="text" id="name" placeholder="Name" /><br />
+        <span id="e1" style="color: red"></span><br />
+
+        Password: <br />
+        <input type="password" id="password" placeholder="Password" /><br />
+        <span id="e2" style="color: red"></span><br />
+
+        Email: <br />
+        <input type="email" id="email" placeholder="Email" /><br />
+        <span id="e3" style="color: red"></span><br />
+
+        Confirm Password: <br />
+        <input type="password" id="con" /><br />
+        <span id="e4" style="color: red"></span><br />
+
+        <br />
+        <pre style="font-size: large">message</pre>
+        <textarea name="" id="text" placeholder="text here"></textarea>
+
+        <br />
+        <span id="e5" style="color: red"></span>
+        <br />
+        <input type="file" id="file" />
+        <br />
+
+        <span id="e6" style="color: rgb(222, 18, 18);"></span>
+        <br />
+        <input type="checkbox" id="agree" /> I agree to all statements
+        <br /><br />
+
+        <br />
+        <button
+          type="submit"
+          style="
+            background-color: rgb(30, 184, 19);
+            color: white;
+            cursor: pointer;
+            padding: 4px;
+            width: 200px;
+          "
+        >
+          Submit
+        </button>
+      </form>
+    </div>
+
+<br> 
+<button style="background-color: blue; color: beige ; padding: 10px; cursor: pointer; margin: 20px; border-radius: 10px;">Download image</button>
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
